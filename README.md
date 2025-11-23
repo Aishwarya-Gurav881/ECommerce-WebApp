@@ -64,6 +64,6 @@ Followed MVC + layered architecture
 
 📬 Contact
 
-Aishwarya Mahantesh Mantrannavar
+Aishwarya Gurav
 
-📧 Email: aishwaryamantrannavara@gmail.com
+📧 Email: aishwaryagurav100@gmail.com
