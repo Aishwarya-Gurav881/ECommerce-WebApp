@@ -105,7 +105,4 @@ public class ViweController {
 			session.removeAttribute("error");
 		}
 	}
-
-
-
 }
